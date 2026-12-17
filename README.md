@@ -1,20 +1,30 @@
 # Weather-App
 
+> A simple weather app.
+
 ## About
 
-A simple weather app.
+This is a HTML project. A fuller description still needs to be written by the owner.
+
+## Tech stack
 
 - **Main language:** HTML
-- **Origin:** This repository is a fork of another project.
-- **Last updated:** 2026-03-01
 
-## Files
+## Project structure
 
 - `index.html`
 - `main.css`
 - `main.js`
 - `weather app.jpg`
 
+## Getting started
+
+Run instructions are not written yet. Check the files listed above.
+
 ## Status
 
-Work in progress. Add setup and usage steps here once they are confirmed.
+Last updated 2026-12-17.
+
+## License
+
+No license file yet.
